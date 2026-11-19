@@ -6,9 +6,10 @@ UNIMARC is an international standard that specifies format structure for bibliog
 
 ## Installation
 
-1. Clone marc-file-access repository.
+1. Clone marc-file-access repository
 1. Build it with mvn clean install
-1. Add marc-file-access-VERSION.jar to your classpath.
+1. Add marc-file-access-VERSION.jar to your classpath
+1. Optionally run acceptance tests with mvn verify
 
 ## Usage
 
