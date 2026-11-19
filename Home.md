@@ -13,6 +13,8 @@ UNIMARC is an international standard that specifies format structure for bibliog
 
 ## Usage
 
+THIS NEEDS TO BE UPDATED TO 1.0 LEVEL
+
 ### Instantiate record reader, and read list of records from file
 
     RecordReader recordReader = (RecordReader) new ClassPathXmlApplicationContext(RecordReader.class.getName() + ".xml").getBean("marcFileReader");
